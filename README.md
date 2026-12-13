@@ -16,8 +16,11 @@ EFI for ASROCK Z490M ITX/AC with OpenCore bootloader (iMac20,2 / DW1560 Broadcom
 - OpenCore / 全部 kext / `config.plist` 与仓库 `asrock_z490m_efi` 的
   `feature/simplebcm` 分支逐字节一致（`ocvalidate` 通过）。
 
-具体方案说明、验证记录、已知限制（含 Mac→iPhone 隔空投送单向为 DW1560 蓝牙侧
-已知问题、v1.2.1 热点 bug 已修复）见 `asrock_z490m_efi` 仓库 README。
+2026-12-13 18:05 实机验证：升级 1.2.1 并更新到 macOS 15.8.3 后，
+**双向隔空投送（含本机 → iPhone）均正常**，v1.2.0 的 WiFi 热点 bug 已在 1.2.1 修复。
+此前 Mac→iPhone「等待中」是残留 OCLP 用户态补丁与原生 Skywalk 栈混用所致，
+随系统更新清理补丁后消失，非网卡硬件限制。
+具体方案说明与完整验证记录见 `asrock_z490m_efi` 仓库 README。
 
 ## 历史存档
 
